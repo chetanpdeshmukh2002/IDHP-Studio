@@ -1,0 +1,35 @@
+# Environment variables and API keys
+.env
+*.env
+
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Local databases and runtime logs
+*.db
+*.sqlite
+*.sqlite3
+idhp_history.db
+*.log
+
+# Model artifacts and local caches (keep tracked production models in models/)
+model_cache.pkl
+.cache/
+.DS_Store
+Thumbs.db
+
+# IDE and Editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
