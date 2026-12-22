@@ -1,0 +1,180 @@
+{"text": "can you factor x squared plus 4 x plus 4", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "i need a hotel room for 7 people in st louis for november 3rd through 5th", "intent": "general", "source_intent": "book_hotel", "source": "CLINC150", "split": "val"}
+{"text": "what is 87 divided by 4", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "speak navajo", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "you must change your language setting to russian", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "how many tablespoons are there in half of a cup", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "i need to text joe", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "how do you spell dessert", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "what is the definition of the word migrate", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "i need your assistance to solve this math problem", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "can you subract 36 from 5", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "give me celcius to fahrenheit", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "i ruined my card when it got washed", "intent": "general", "source_intent": "damaged_card", "source": "CLINC150", "split": "val"}
+{"text": "tell me how to spell the word dessert", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "how many tablespoons is 5 teaspoons", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "can you give me the carry-on rules for american airlines", "intent": "general", "source_intent": "carry_on", "source": "CLINC150", "split": "val"}
+{"text": "how many ml's are in a gallon", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "what is 543 times 344", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "would you say you are a bot", "intent": "general", "source_intent": "are_you_a_bot", "source": "CLINC150", "split": "val"}
+{"text": "make the male british accent please", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "how to spell: dessert", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "i need new language", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "do i have enough fuel to get to buffalo", "intent": "general", "source_intent": "gas", "source": "CLINC150", "split": "val"}
+{"text": "tell me how to spell doctor", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "can i make reservations at spago in beverly hills", "intent": "general", "source_intent": "accept_reservations", "source": "CLINC150", "split": "val"}
+{"text": "please add onto my phone", "intent": "general", "source_intent": "sync_device", "source": "CLINC150", "split": "val"}
+{"text": "was my order delivered", "intent": "general", "source_intent": "order_status", "source": "CLINC150", "split": "val"}
+{"text": "define monetary for me please", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "i want a text sent to bob saying i will be late", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "has my card application successfully gone through", "intent": "general", "source_intent": "application_status", "source": "CLINC150", "split": "val"}
+{"text": "text mollie saying 'i am on my way", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "spell doctor", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "i need to book a reservation for 3 at xenophobe under the name zebee", "intent": "general", "source_intent": "restaurant_reservation", "source": "CLINC150", "split": "val"}
+{"text": "what is the correct spelling of the word: dessert", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "set me an alarm right now", "intent": "general", "source_intent": "alarm", "source": "CLINC150", "split": "val"}
+{"text": "please send a text to danny saying that i'm running late", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "in what timezone is atlanta located", "intent": "general", "source_intent": "timezone", "source": "CLINC150", "split": "val"}
+{"text": "tell me the exchange rate between here and country b", "intent": "general", "source_intent": "exchange_rate", "source": "CLINC150", "split": "val"}
+{"text": "change your accent now", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "please change my account to another one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "how is the word umbrella spelled", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "does more than one carry on cost extra at ryanair", "intent": "general", "source_intent": "carry_on", "source": "CLINC150", "split": "val"}
+{"text": "who is your designer", "intent": "general", "source_intent": "who_made_you", "source": "CLINC150", "split": "val"}
+{"text": "for the love of all that good change your accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "have my goods been delivered yet", "intent": "general", "source_intent": "order_status", "source": "CLINC150", "split": "val"}
+{"text": "my vacation to spain is coming up and i need my bank to know", "intent": "general", "source_intent": "travel_notification", "source": "CLINC150", "split": "val"}
+{"text": "what is seventeen plus three", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "i need to know favorable reviews about boston restaurant", "intent": "general", "source_intent": "restaurant_reviews", "source": "CLINC150", "split": "val"}
+{"text": "how many teaspoons in an ounce", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "how many ounces in a cup", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "what if any meetings do i have today", "intent": "general", "source_intent": "meeting_schedule", "source": "CLINC150", "split": "val"}
+{"text": "i need to know how many teaspoons are equivalent to two tablesppons", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "what is 13 times 57", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "tell me the meaning of condemnation", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "how many teaspoons make up in 1 tablespoon", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "convert 2 cups to liters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "please change your language setting to russian", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "what is the correct amount of ounces in a pound", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "what is the meaning of fascism", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "does boston restaurant have favorable reviews", "intent": "general", "source_intent": "restaurant_reviews", "source": "CLINC150", "split": "val"}
+{"text": "how can i say \"cancel my order\" in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "val"}
+{"text": "in spanish, meet me tomorrow is said how", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "val"}
+{"text": "what is the total number of pints in two quarts", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "may i please have a definition for the work churlish", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "please change your accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "is 126 divisible by 8", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "what song am i hearing", "intent": "general", "source_intent": "what_song", "source": "CLINC150", "split": "val"}
+{"text": "i just don't know", "intent": "general", "source_intent": "maybe", "source": "CLINC150", "split": "val"}
+{"text": "can i apply for a paypal master card", "intent": "general", "source_intent": "new_card", "source": "CLINC150", "split": "val"}
+{"text": "can you tell me the number of ounces in a quart", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "how can i say thank you very much in chinese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "val"}
+{"text": "please define institutional racism", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "what is the derivative of x squared plus 5", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "how cold is it in wisconsin today", "intent": "general", "source_intent": "weather", "source": "CLINC150", "split": "val"}
+{"text": "can you please change you accent to the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "text mom saying happy birthday", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "how much vacation do i have saved", "intent": "general", "source_intent": "pto_balance", "source": "CLINC150", "split": "val"}
+{"text": "please change your response language to english", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "change to a different accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "does my visa have international transaction fees", "intent": "general", "source_intent": "international_fees", "source": "CLINC150", "split": "val"}
+{"text": "could you translate this into chinese for me, please", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "val"}
+{"text": "would you tell me how to say goodbye in france", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "val"}
+{"text": "i need you to text mickey saying 'can we reschedule", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "can you multiply 45 by 23", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "how much country of canada money would i get for $100", "intent": "general", "source_intent": "exchange_rate", "source": "CLINC150", "split": "val"}
+{"text": "how is dim sum at legend", "intent": "general", "source_intent": "restaurant_reviews", "source": "CLINC150", "split": "val"}
+{"text": "how to cash in visa card rewards", "intent": "general", "source_intent": "redeem_rewards", "source": "CLINC150", "split": "val"}
+{"text": "can you add 5 and 89", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "how much do i have to pay for my shell gas card bill", "intent": "general", "source_intent": "bill_balance", "source": "CLINC150", "split": "val"}
+{"text": "tell me please what paean means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "how can i change your response language", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "i need to know how to say hello in france", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "val"}
+{"text": "speak french", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "please define erection for me", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "what is 89 divided by 3", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "what does idiosyncratic mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "what is the sum of 3, 7, 9, and 24", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "send a text to mom saying i'm on my way", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "what is the square root of 8814", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "will i get charged extra for using my card while in tulsa", "intent": "general", "source_intent": "international_fees", "source": "CLINC150", "split": "val"}
+{"text": "send robert a text from me telling him okay", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "do i have tortillas on my shopping list if not please add it", "intent": "general", "source_intent": "shopping_list_update", "source": "CLINC150", "split": "val"}
+{"text": "what kind of questions can you answer", "intent": "general", "source_intent": "what_can_i_ask_you", "source": "CLINC150", "split": "val"}
+{"text": "how healthy is pumpkin pie", "intent": "general", "source_intent": "nutrition_info", "source": "CLINC150", "split": "val"}
+{"text": "please tell me how to spell umbrella", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "what's the name you were given", "intent": "general", "source_intent": "what_is_your_name", "source": "CLINC150", "split": "val"}
+{"text": "call my friend aj", "intent": "general", "source_intent": "make_call", "source": "CLINC150", "split": "val"}
+{"text": "text joe", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "i want to be called tom", "intent": "general", "source_intent": "change_user_name", "source": "CLINC150", "split": "val"}
+{"text": "don't connect to my phone anymore", "intent": "general", "source_intent": "sync_device", "source": "CLINC150", "split": "val"}
+{"text": "text john with the message 'where are you", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "show me a hotel that has good reviews in kansas city", "intent": "general", "source_intent": "book_hotel", "source": "CLINC150", "split": "val"}
+{"text": "let carl know that he sucks", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "give me kilograms to pounds", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "where exactly am i at the moment", "intent": "general", "source_intent": "current_location", "source": "CLINC150", "split": "val"}
+{"text": "when will my order arrive", "intent": "general", "source_intent": "order_status", "source": "CLINC150", "split": "val"}
+{"text": "help me change my account", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "send a text to joe", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "how would i go about spelling malignant", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "how many ounces is 2 and half cups", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "tell me how to spell malignant", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "i don't want to hear this song; skip it", "intent": "general", "source_intent": "next_song", "source": "CLINC150", "split": "val"}
+{"text": "what does indignation mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "robbie needs to know aboutthis so would you text robbie to let them know", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "val"}
+{"text": "does canada require a visa", "intent": "general", "source_intent": "international_visa", "source": "CLINC150", "split": "val"}
+{"text": "confirm my friday reservation at 2:00", "intent": "general", "source_intent": "confirm_reservation", "source": "CLINC150", "split": "val"}
+{"text": "please use a male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "what's the wait like at chima brazilian steakhouse at this time", "intent": "general", "source_intent": "how_busy", "source": "CLINC150", "split": "val"}
+{"text": "how should i spell malignant", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "how do i ask about the weather in chinese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "val"}
+{"text": "tell me my reminder list", "intent": "general", "source_intent": "reminder", "source": "CLINC150", "split": "val"}
+{"text": "when am i boarding my flight", "intent": "general", "source_intent": "flight_status", "source": "CLINC150", "split": "val"}
+{"text": "would you skip past this song and just play what comes next", "intent": "general", "source_intent": "next_song", "source": "CLINC150", "split": "val"}
+{"text": "can you translate this name into spanish for me, please", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "val"}
+{"text": "does my capital one credit card have international transaction fees", "intent": "general", "source_intent": "international_fees", "source": "CLINC150", "split": "val"}
+{"text": "move over to the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "help me solve this math equation", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "what is the meaning of word alliance", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "i want to know what trenchant means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "how do i make chicken alfredo", "intent": "general", "source_intent": "recipe", "source": "CLINC150", "split": "val"}
+{"text": "define ambivalence for me please", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "how many gallons is 50 liters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "can you spell the word umbrella for me", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "i want to hear jokes about toddlers", "intent": "general", "source_intent": "tell_joke", "source": "CLINC150", "split": "val"}
+{"text": "how many teaspoons in one tablespoon", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "how many ounces in a liter", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "what does distinguish mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "change language please", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "change your language setting to spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "change over to the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "can you define the word schadenfreude", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "multiply 7 and 42", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "what other accents can you use", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "i need to know what dominate means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "what’s the name of this song", "intent": "general", "source_intent": "what_song", "source": "CLINC150", "split": "val"}
+{"text": "what's the equivalent of 1 cup to pounds", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "do you know where my cellphone is", "intent": "general", "source_intent": "find_phone", "source": "CLINC150", "split": "val"}
+{"text": "what does unsavory mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "please spell the word umbrella", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "roll a 6 sided die and tell me the result", "intent": "general", "source_intent": "roll_dice", "source": "CLINC150", "split": "val"}
+{"text": "speak german", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "what is the correct spelling for malignant", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "what is the square root of 888", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "uber ride available from here to downtown", "intent": "general", "source_intent": "uber", "source": "CLINC150", "split": "val"}
+{"text": "how do i convert a cup to ml", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}
+{"text": "add up 8 and 7", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "tell me the meaning of hegemony", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "i want you to use a different accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "val"}
+{"text": "can you tell me what a septuagenarian is", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "define antagonist for me please", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "val"}
+{"text": "what will i need to make lasagna", "intent": "general", "source_intent": "ingredients_list", "source": "CLINC150", "split": "val"}
+{"text": "what date will it be 5 days from now", "intent": "general", "source_intent": "date", "source": "CLINC150", "split": "val"}
+{"text": "can you divide 100 by 20", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "how long does it usually take for a new credit card to come", "intent": "general", "source_intent": "replacement_card_duration", "source": "CLINC150", "split": "val"}
+{"text": "can you tell me the square root of pi", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "val"}
+{"text": "spell: dessert", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "val"}
+{"text": "you need to change your language setting to russian please", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "val"}
+{"text": "i need know know the reward balance for my visa", "intent": "general", "source_intent": "rewards_balance", "source": "CLINC150", "split": "val"}
+{"text": "move three hundred and fifty dollars from my citibank savings account to my chase savings account", "intent": "general", "source_intent": "transfer", "source": "CLINC150", "split": "val"}
+{"text": "i need kilograms to milligrams", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "val"}

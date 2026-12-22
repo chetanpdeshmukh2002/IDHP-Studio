@@ -1,0 +1,39 @@
+{
+  "source": "data\\raw\\clinc150\\data_full.json",
+  "random_seed": 42,
+  "splits": {
+    "train": {
+      "rows": 900,
+      "per_idhp_label": {
+        "general": 300,
+        "learning": 300,
+        "writing": 300
+      },
+      "file": "data\\processed\\clinc150_idhp_train.jsonl"
+    },
+    "val": {
+      "rows": 180,
+      "per_idhp_label": {
+        "general": 60,
+        "learning": 60,
+        "writing": 60
+      },
+      "file": "data\\processed\\clinc150_idhp_val.jsonl"
+    },
+    "test": {
+      "rows": 270,
+      "per_idhp_label": {
+        "general": 90,
+        "learning": 90,
+        "writing": 90
+      },
+      "file": "data\\processed\\clinc150_idhp_test.jsonl"
+    }
+  },
+  "warning": "CLINC150 supplies no direct coding, analysis, or summarization examples. Keep the rule router for those labels until IDHP-specific data is collected.",
+  "missing_idhp_labels": [
+    "coding",
+    "analysis",
+    "summarization"
+  ]
+}

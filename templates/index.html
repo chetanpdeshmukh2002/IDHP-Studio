@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IDHP Studio — Intent-Driven Hybrid Prompting</title>
+  <meta name="description" content="Research-grade Intent-Driven Hybrid Prompting Studio with inspectable prompt blueprints, live evaluation, and empirical comparison.">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Main Header & Navigation -->
+    <header class="app-header">
+      <div class="header-left">
+        <a class="brand" href="/" id="brandLogo">
+          <span class="brand-spark">✦</span> IDHP <small>STUDIO</small>
+        </a>
+        <nav class="nav-tabs" role="tablist">
+          <button class="nav-tab active" data-tab="studio" id="tabStudio">Studio</button>
+          <button class="nav-tab" data-tab="arena" id="tabArena">Compare Arena</button>
+          <button class="nav-tab" data-tab="history" id="tabHistory">History & Sessions</button>
+          <button class="nav-tab" data-tab="research" id="tabResearch">Research Lab</button>
+        </nav>
+      </div>
+      <div class="header-right">
+        <div class="status-indicator">
+          <i class="status-dot"></i>
+          <span id="engineStatus">Checking engine...</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- TAB 1: STUDIO WORKSPACE -->
+    <main id="viewStudio" class="view-panel active">
+      <section class="hero">
+        <p class="eyebrow">INTENT-DRIVEN HYBRID PROMPTING</p>
+        <h1>Turn a rough idea into<br><em>a prompt that performs.</em></h1>
+        <p class="lead">IDHP combines machine learning intent classification, heuristic routing, and structured blueprints. Deterministic by default; Gemini-powered for generation and empirical comparison.</p>
+      </section>
+
+      <section class="workspace-grid">
+        <!-- Left: Composer & Controls -->
+        <div class="composer-column">
+          <div class="panel composer-panel">
+            <div class="panel-head">
+              <h2>1. Input Your Raw Prompt</h2>
+              <span id="charCount" class="badge-mono">0 / 12,000</span>
+            </div>
+            
+            <textarea id="promptInput" maxlength="12000" placeholder="Example: Create a beginner-friendly Python REST API using Flask, with JWT authentication, error handling, and unit tests."></textarea>
+            
+            <div class="quick-examples">
+              <span class="quick-label">Quick Templates:</span>
+              <button type="button" data-example="Build a complete FastAPI backend service for an e-commerce shopping cart with PostgreSQL and JWT auth.">FastAPI Service</button>
+              <button type="button" data-example="Write a persuasive launch announcement email to introduce our sustainable coffee brand to remote workers.">Launch Email</button>
+              <button type="button" data-example="Compare Kubernetes vs Docker Swarm for managing 50 microservices, focusing on operational complexity.">K8s vs Swarm</button>
+              <button type="button" data-example="Summarize this 10-page earnings report into 5 concise bullet points highlighting revenue and profit margins.">5-Bullet Summary</button>
+              <button type="button" data-example="Explain quantum entanglement to a curious 12-year-old student using a visual sock analogy and a mini quiz.">Quantum Analogy</button>
+            </div>
+
+            <!-- Optimization Controls Drawer -->
+            <details class="controls-drawer" id="controlsDrawer">
+              <summary>
+                <span>Optimization Specifications</span>
+                <small>Override detected intent, audience, tone, or format</small>
+              </summary>
+              <div class="controls-grid">
+                <label>
+                  Target Intent
+                  <select id="ctrlIntent">
+                    <option value="auto">Auto-detect (Hybrid ML + Rules)</option>
+                    <option value="coding">Software Development (Coding)</option>
+                    <option value="writing">Writing & Content</option>
+                    <option value="analysis">Analysis & Research</option>
+                    <option value="summarization">Summarization</option>
+                    <option value="learning">Learning & Tutoring</option>
+                  </select>
+                </label>
+                <label>
+                  Target Audience
+                  <input id="ctrlAudience" type="text" value="General audience" maxlength="160" placeholder="e.g., Senior Engineers, 10-year-old, Executive Team">
+                </label>
+                <label>
+                  Tone & Demeanor
+                  <select id="ctrlTone">
+                    <option>Clear and professional</option>
+                    <option>Technical</option>
+                    <option>Concise</option>
+                    <option>Friendly</option>
+                    <option>Persuasive</option>
+                    <option>Creative</option>
+                    <option>Academic</option>
+                    <option>Executive</option>
+                  </select>
+                </label>
+                <label>
+                  Output Format
+                  <select id="ctrlFormat">
+                    <option>Auto-detect</option>
+                    <option>Structured Markdown</option>
+                    <option>Code</option>
+                    <option>Bullet list</option>
+                    <option>Step-by-step</option>
+                    <option>Table</option>
+                    <option>Email</option>
+                    <option>JSON</option>
+                    <option>Markdown</option>
+                  </select>
+                </label>
+                <label>
+                  Output Language
+                  <input id="ctrlLanguage" type="text" value="English" maxlength="60">
+                </label>
+                <label class="checkbox-inline">
+                  <input id="ctrlCot" type="checkbox" checked>
+                  <span>Include Chain-of-Thought planning</span>
+                </label>
+              </div>
+            </details>
+
+            <div class="composer-actions">
+              <label class="switch-container">
+                <input id="useLlmRefine" type="checkbox">
+                <span class="switch-slider"></span>
+                <span class="switch-text">Optional LLM Refinement <small id="llmOptHint">(Opt-in · Never required)</small></span>
+              </label>
+
+              <div class="button-group">
+                <button id="btnOptimize" class="btn-primary">
+                  Build IDHP Blueprint <b>→</b>
+                </button>
+              </div>
+            </div>
+            <p id="composerError" class="error-msg"></p>
+          </div>
+        </div>
+
+        <!-- Right: Methodology Overview -->
+        <div class="methodology-column">
+          <div class="panel method-panel">
+            <p class="eyebrow">THE IDHP METHODOLOGY</p>
+            <ol class="method-steps">
+              <li>
+                <b>1. Hybrid Intent Routing</b>
+                <span>Arbitrates between trained TF-IDF classifier and keyword patterns with confidence calibration.</span>
+              </li>
+              <li>
+                <b>2. Structured PromptSpec Extraction</b>
+                <span>Deconstructs goal, isolated context, audience, domain, length, and constraints.</span>
+              </li>
+              <li>
+                <b>3. Intent Blueprint Assembly</b>
+                <span>Applies specialized architectural directives, safety delimiters, and CoT reasoning.</span>
+              </li>
+              <li>
+                <b>4. Structural & Safety Validation</b>
+                <span>Empirically verifies quality criteria before optional LLM execution.</span>
+              </li>
+            </ol>
+          </div>
+          <div class="panel privacy-note">
+            <span class="note-icon">🔒</span>
+            <p><strong>Local-First Architecture:</strong> Deterministic prompt optimization executes 100% locally in Python without cloud dependencies. Gemini is invoked only when generating final answers.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESULTS SECTION: BLUEPRINT & GENERATION -->
+      <section id="studioResults" class="results-section" hidden>
+        <div class="result-header">
+          <div>
+            <p class="eyebrow">OPTIMIZATION BLUEPRINT</p>
+            <h2>Your Validated Prompt Blueprint</h2>
+          </div>
+          <div class="result-toolbar">
+            <button id="btnCopyPrompt" class="btn-secondary">Copy Blueprint</button>
+            <button id="btnDownloadPrompt" class="btn-secondary">Download .md</button>
+            <button id="btnOpenInArena" class="btn-secondary">Send to Compare Arena</button>
+          </div>
+        </div>
+
+        <div class="results-grid">
+          <!-- Main Output & Blueprint Editor -->
+          <article class="panel blueprint-panel">
+            <div class="intent-bar">
+              <div class="intent-meta">
+                <span id="badgeIntent" class="badge-intent">Coding</span>
+                <span id="badgeConfidence" class="badge-confidence">96% confidence</span>
+                <span id="badgeSource" class="badge-source">Hybrid Agreement</span>
+              </div>
+              <div class="mode-meta">
+                <span id="badgeMode" class="badge-mode">deterministic IDHP</span>
+              </div>
+            </div>
+
+            <!-- Low Confidence Clarification Banner -->
+            <div id="clarificationBanner" class="clarification-box" hidden>
+              <div class="clarification-header">
+                <b>⚠️ Router Uncertainty or Conflict Detected</b>
+                <p>The routing engine detected potential ambiguity between keyword rules and ML prediction. Please select the intended task profile:</p>
+              </div>
+              <div class="clarification-controls">
+                <select id="clarificationChoice"></select>
+                <button id="btnConfirmClarification" class="btn-sm">Apply & Rebuild</button>
+              </div>
+            </div>
+
+            <pre id="blueprintOutput" contenteditable="true" spellcheck="false"></pre>
+
+            <!-- Step 2: Answer Generation Module -->
+            <div class="generation-card">
+              <div class="generation-header">
+                <div>
+                  <h3>2. Generate Answer with Gemini</h3>
+                  <p>Execute the optimized prompt through Google GenAI to produce the final deliverable.</p>
+                </div>
+                <button id="btnGenerateAnswer" class="btn-accent">Generate Deliverable ✦</button>
+              </div>
+              
+              <div id="generationLoading" class="loading-state" hidden>
+                <div class="spinner"></div>
+                <p>Generating answer via Gemini... please wait.</p>
+              </div>
+
+              <div id="generationError" class="error-box" hidden></div>
+
+              <div id="generationResult" class="generation-output" hidden>
+                <div class="output-meta">
+                  <span id="genModel" class="badge-mono">gemini-2.5-flash</span>
+                  <span id="genLatency" class="badge-mono">1,420 ms</span>
+                  <button id="btnCopyAnswer" class="btn-sm">Copy Answer</button>
+                </div>
+                <div id="answerContent" class="markdown-preview"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sidebar: Diagnostics & Specs -->
+          <aside class="diagnostics-column">
+            <div class="panel diag-card">
+              <h3>Extracted PromptSpec</h3>
+              <dl id="specList" class="spec-dl"></dl>
+            </div>
+
+            <div class="panel diag-card">
+              <div class="card-head-flex">
+                <h3>Quality & Safety Checks</h3>
+                <span id="qualityScoreBadge" class="score-pill">100%</span>
+              </div>
+              <ul id="checksList" class="checks-ul"></ul>
+            </div>
+
+            <div class="panel diag-card">
+              <h3>Execution Pipeline</h3>
+              <ol id="pipelineTrace" class="pipeline-ol"></ol>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- TAB 2: COMPARE ARENA -->
+    <section id="viewArena" class="view-panel" hidden>
+      <div class="section-title">
+        <p class="eyebrow">EMPIRICAL COMPARISON</p>
+        <h2>Original Prompt vs IDHP Blueprint</h2>
+        <p class="lead">Run both prompts side-by-side through Gemini to evaluate real-world performance, precision, and adherence.</p>
+      </div>
+
+      <div class="panel arena-setup">
+        <div class="arena-input-row">
+          <textarea id="arenaPrompt" placeholder="Enter a prompt to compare (e.g., 'Write a python script to scrape stock prices and save to CSV')."></textarea>
+          <button id="btnRunComparison" class="btn-primary">Run Side-by-Side Comparison <b>⚡</b></button>
+        </div>
+        <p id="arenaError" class="error-msg"></p>
+      </div>
+
+      <div id="arenaLoading" class="loading-state" hidden>
+        <div class="spinner"></div>
+        <p>Executing both original and IDHP prompts in parallel via Gemini...</p>
+      </div>
+
+      <div id="arenaResults" class="arena-comparison-grid" hidden>
+        <!-- Left: Original -->
+        <article class="panel arena-card">
+          <div class="arena-card-header">
+            <h3>Original Baseline Prompt</h3>
+            <span id="originalLatency" class="badge-mono">0 ms</span>
+          </div>
+          <div class="arena-prompt-preview">
+            <p><strong>Input:</strong> <span id="arenaOriginalPrompt"></span></p>
+          </div>
+          <div class="arena-answer-box">
+            <h4>Generated Answer</h4>
+            <div id="arenaOriginalAnswer" class="markdown-preview"></div>
+          </div>
+        </article>
+
+        <!-- Right: IDHP Optimized -->
+        <article class="panel arena-card highlight-card">
+          <div class="arena-card-header">
+            <h3>IDHP Blueprint Deliverable</h3>
+            <span id="idhpLatency" class="badge-mono">0 ms</span>
+          </div>
+          <div class="arena-prompt-preview">
+            <details>
+              <summary>View Full IDHP Blueprint</summary>
+              <pre id="arenaIdhpPrompt" class="compact-pre"></pre>
+            </details>
+          </div>
+          <div class="arena-answer-box">
+            <h4>Generated Answer</h4>
+            <div id="arenaIdhpAnswer" class="markdown-preview"></div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Human Evaluation Rating Widget -->
+      <div id="arenaRatingWidget" class="panel rating-widget" hidden>
+        <h3>Record Human Evaluation Rating</h3>
+        <p>Objectively evaluate which deliverable better fulfilled the task specifications:</p>
+        <div class="rating-buttons">
+          <button class="btn-rating" data-vote="idhp_better">🏆 IDHP Better</button>
+          <button class="btn-rating" data-vote="tie">⚖️ Tie / Equal Quality</button>
+          <button class="btn-rating" data-vote="original_better">🔄 Original Better</button>
+        </div>
+        <div class="rating-notes-row">
+          <input id="ratingNotes" type="text" placeholder="Optional notes on why (e.g., 'IDHP provided complete error handling and runnable test code').">
+          <span id="ratingStatus" class="status-pill"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: HISTORY & SESSIONS -->
+    <section id="viewHistory" class="view-panel" hidden>
+      <div class="section-title-flex">
+        <div>
+          <p class="eyebrow">SESSION PERSISTENCE</p>
+          <h2>Optimization History & Corrections</h2>
+        </div>
+        <div class="history-actions">
+          <button id="btnRefreshHistory" class="btn-secondary">Refresh</button>
+          <button id="btnClearHistory" class="btn-danger">Clear All History</button>
+        </div>
+      </div>
+
+      <div class="panel history-toolbar">
+        <div class="history-filters">
+          <input id="historySearch" type="text" placeholder="Search prompts or blueprints...">
+          <select id="historyFilterIntent">
+            <option value="all">All Intents</option>
+            <option value="coding">Coding</option>
+            <option value="writing">Writing</option>
+            <option value="analysis">Analysis</option>
+            <option value="summarization">Summarization</option>
+            <option value="learning">Learning</option>
+            <option value="general">General</option>
+          </select>
+        </div>
+        <span id="historyCountBadge" class="badge-mono">0 records</span>
+      </div>
+
+      <div id="historyList" class="history-cards-container">
+        <!-- Dynamically rendered history cards -->
+      </div>
+    </section>
+
+    <!-- TAB 4: RESEARCH LAB -->
+    <section id="viewResearch" class="view-panel" hidden>
+      <div class="section-title-flex">
+        <div>
+          <p class="eyebrow">EMPIRICAL BENCHMARKS & EVALUATION</p>
+          <h2>Research Laboratory</h2>
+        </div>
+        <div class="research-actions">
+          <button id="btnRunBenchmark" class="btn-primary">Run Live Benchmark</button>
+          <button id="btnRunAblation" class="btn-accent">Run Ablation Study</button>
+          <button id="btnExportCsv" class="btn-secondary">Export Metrics CSV</button>
+          <button id="btnExportJson" class="btn-secondary">Export JSON Report</button>
+        </div>
+      </div>
+
+      <!-- Live Metric Tiles -->
+      <div class="metrics-grid">
+        <div class="panel metric-card">
+          <p class="metric-label">CLASSIFIER ACCURACY</p>
+          <h3 id="statAccuracy">79.4%</h3>
+          <span class="metric-sub">TF-IDF + Balanced Logistic Regression</span>
+        </div>
+        <div class="panel metric-card">
+          <p class="metric-label">MACRO F1-SCORE</p>
+          <h3 id="statMacroF1">0.762</h3>
+          <span class="metric-sub">Across 6 IDHP Intent Classes</span>
+        </div>
+        <div class="panel metric-card">
+          <p class="metric-label">DATASET SAMPLES</p>
+          <h3 id="statSamples">19,088</h3>
+          <span class="metric-sub">CLINC150, Dolly15k, Coding Seeds</span>
+        </div>
+        <div class="panel metric-card">
+          <p class="metric-label">CROSS-SPLIT LEAKAGE</p>
+          <h3 id="statLeakage" class="text-green">0.00%</h3>
+          <span class="metric-sub">Verified 100% Disjoint Splits</span>
+        </div>
+      </div>
+
+      <!-- Confusion Matrix & Class Breakdown -->
+      <div class="research-grid">
+        <div class="panel matrix-panel">
+          <h3>Intent Confusion Matrix (Test Set)</h3>
+          <div id="matrixContainer" class="matrix-wrapper"></div>
+        </div>
+
+        <div class="panel class-metrics-panel">
+          <h3>Per-Class Performance Metrics</h3>
+          <table class="data-table" id="classMetricsTable">
+            <thead>
+              <tr>
+                <th>Intent</th>
+                <th>Precision</th>
+                <th>Recall</th>
+                <th>F1-Score</th>
+                <th>Support</th>
+              </tr>
+            </thead>
+            <tbody id="classMetricsBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Ablation Study Results Table -->
+      <div class="panel ablation-panel">
+        <div class="card-head-flex">
+          <div>
+            <h3>Ablation Study Matrix</h3>
+            <p class="card-desc">Comparing individual component contributions to routing accuracy and prompt structural completeness.</p>
+          </div>
+          <span id="ablationStatusPill" class="status-pill"></span>
+        </div>
+        <table class="data-table" id="ablationTable">
+          <thead>
+            <tr>
+              <th>Configuration Mode</th>
+              <th>Intent Accuracy</th>
+              <th>Avg Quality Score</th>
+              <th>Checks Pass Rate</th>
+            </tr>
+          </thead>
+          <tbody id="ablationBody">
+            <!-- Dynamic rows -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Data Quality & Provenance Audit -->
+      <div class="panel data-audit-panel">
+        <h3>Dataset Provenance & Split Distribution</h3>
+        <div id="dataQualityReport" class="audit-summary"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

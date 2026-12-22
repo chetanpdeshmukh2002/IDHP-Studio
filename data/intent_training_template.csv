@@ -1,0 +1,13 @@
+text,intent,source,split
+"Build a Flask API that accepts image uploads and returns metadata.",coding,seed,train
+"Debug this PostgreSQL query and explain the performance issue.",coding,seed,train
+"Write product-page copy for a reusable water bottle.",writing,seed,train
+"Draft a polite follow-up email after an interview.",writing,seed,train
+"Compare the benefits and risks of a subscription pricing model.",analysis,seed,train
+"Analyze these survey results and give three recommendations.",analysis,seed,train
+"Summarize this report as five factual bullet points.",summarization,seed,train
+"Create a TLDR of this meeting transcript.",summarization,seed,train
+"Teach me recursion using a simple visual analogy.",learning,seed,train
+"Make a beginner lesson plan for basic personal finance.",learning,seed,train
+"What is the capital of Brazil?",general,seed,train
+"Translate this sentence to Spanish.",general,seed,train

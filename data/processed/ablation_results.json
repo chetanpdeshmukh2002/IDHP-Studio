@@ -1,0 +1,160 @@
+{
+  "routing_evaluation": {
+    "total_samples": 30,
+    "overall_accuracy": 0.7,
+    "rule_accuracy": 0.7667,
+    "ml_accuracy": 0.5,
+    "rule_ml_agreement_rate": 0.4,
+    "conflict_rate": 0.5333,
+    "macro_avg": {
+      "precision": 0.7704,
+      "recall": 0.7,
+      "f1_score": 0.6773
+    },
+    "class_metrics": {
+      "analysis": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1_score": 0.6,
+        "support": 5
+      },
+      "coding": {
+        "precision": 0.5556,
+        "recall": 1.0,
+        "f1_score": 0.7143,
+        "support": 5
+      },
+      "general": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1_score": 0.3333,
+        "support": 5
+      },
+      "learning": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1_score": 0.8889,
+        "support": 5
+      },
+      "summarization": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1_score": 0.8,
+        "support": 5
+      },
+      "writing": {
+        "precision": 0.6667,
+        "recall": 0.8,
+        "f1_score": 0.7273,
+        "support": 5
+      }
+    },
+    "confidence_calibration": {
+      "high": {
+        "count": 12,
+        "accuracy": 1.0
+      },
+      "medium": {
+        "count": 17,
+        "accuracy": 0.5294
+      },
+      "low": {
+        "count": 1,
+        "accuracy": 0.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        4
+      ]
+    ],
+    "labels": [
+      "analysis",
+      "coding",
+      "general",
+      "learning",
+      "summarization",
+      "writing"
+    ]
+  },
+  "ablation_study": {
+    "total_benchmark_samples": 30,
+    "ablation_results": {
+      "rules_only": {
+        "name": "Rules Only (No ML)",
+        "intent_accuracy": 0.7667,
+        "avg_quality_score": 100.0,
+        "checks_pass_rate": 100.0
+      },
+      "ml_only": {
+        "name": "ML Only (No Rules)",
+        "intent_accuracy": 0.5,
+        "avg_quality_score": 100.0,
+        "checks_pass_rate": 100.0
+      },
+      "generic_template": {
+        "name": "Generic Template Baseline",
+        "intent_accuracy": 0.7,
+        "avg_quality_score": 14.3,
+        "checks_pass_rate": 14.29
+      },
+      "ml_plus_rules": {
+        "name": "ML + Rules Hybrid",
+        "intent_accuracy": 0.7,
+        "avg_quality_score": 100.0,
+        "checks_pass_rate": 100.0
+      },
+      "full_idhp": {
+        "name": "Full IDHP (Deterministic)",
+        "intent_accuracy": 0.7,
+        "avg_quality_score": 100.0,
+        "checks_pass_rate": 100.0
+      }
+    }
+  }
+}

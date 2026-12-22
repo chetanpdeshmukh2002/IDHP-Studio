@@ -1,0 +1,900 @@
+{"text": "let me talk to you in greek", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "can you translate bat into russian for me", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what is 22+ 6", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "please help me find my phone, because i lost it", "intent": "general", "source_intent": "find_phone", "source": "CLINC150", "split": "train"}
+{"text": "what is intercontinental mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "do you have the time", "intent": "general", "source_intent": "time", "source": "CLINC150", "split": "train"}
+{"text": "i lost my phone, can you help me find it", "intent": "general", "source_intent": "find_phone", "source": "CLINC150", "split": "train"}
+{"text": "tell me when i last got paid", "intent": "general", "source_intent": "payday", "source": "CLINC150", "split": "train"}
+{"text": "the word 'you' got how many letters", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what is the definition of succumb", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i would like to know how to say hello in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "change accent to british male", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can you send a text to someone", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "can i hear the male voice please", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is 15% of 3143", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "where are there current travel alerts", "intent": "general", "source_intent": "travel_alert", "source": "CLINC150", "split": "train"}
+{"text": "how is the word acquaintance spelled", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "i need to know the difference between inches and centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i applied for a new credit card; did it process yet", "intent": "general", "source_intent": "application_status", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert ounces to grams", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i don't know how to spell malfeasance", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "thanks again!", "intent": "general", "source_intent": "thank_you", "source": "CLINC150", "split": "train"}
+{"text": "can i start talking to you in french", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "definition of affiliate is what", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "let's decide with a coin flip", "intent": "general", "source_intent": "flip_coin", "source": "CLINC150", "split": "train"}
+{"text": "what is stupedous meant", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how do you say it's snowing in german", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "call someone for me", "intent": "general", "source_intent": "make_call", "source": "CLINC150", "split": "train"}
+{"text": "do you know how to say where is the restroom in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what is the maximum dollars i can get for 6 yens", "intent": "general", "source_intent": "exchange_rate", "source": "CLINC150", "split": "train"}
+{"text": "i want your accent changed to the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "i need to know the date of my car's last visit to the shop please", "intent": "general", "source_intent": "last_maintenance", "source": "CLINC150", "split": "train"}
+{"text": "what kind of gas should i use to fill the car", "intent": "general", "source_intent": "gas_type", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 31", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what does ajar mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how many ounces in a gallon", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 5", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "is there enough fuel to drive to tampa", "intent": "general", "source_intent": "gas", "source": "CLINC150", "split": "train"}
+{"text": "i may have a fraudulent transaction", "intent": "general", "source_intent": "report_fraud", "source": "CLINC150", "split": "train"}
+{"text": "switch over to the male voice mode", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "how do they say no in germany", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me the definition of yttrbium", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "my luggage is missing i was on spirit flight ab123 from chicago", "intent": "general", "source_intent": "lost_luggage", "source": "CLINC150", "split": "train"}
+{"text": "what is 22 meters in inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "say my name if you know it", "intent": "general", "source_intent": "user_name", "source": "CLINC150", "split": "train"}
+{"text": "so are you human", "intent": "general", "source_intent": "are_you_a_bot", "source": "CLINC150", "split": "train"}
+{"text": "use the word ataraxy in a sentence", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "throw the dice!", "intent": "general", "source_intent": "roll_dice", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell mississippi", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "how would i say i'm not guilty if i were mexican", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "are my tires full or low", "intent": "general", "source_intent": "tire_pressure", "source": "CLINC150", "split": "train"}
+{"text": "what is 606 divided by 5", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what's the nearest starbucks", "intent": "general", "source_intent": "directions", "source": "CLINC150", "split": "train"}
+{"text": "i would prefer to hear the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "let’s chat using spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i need to set up a direct deposit for my paycheck", "intent": "general", "source_intent": "direct_deposit", "source": "CLINC150", "split": "train"}
+{"text": "how many liters are in 500 gallons", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "roll dice now", "intent": "general", "source_intent": "roll_dice", "source": "CLINC150", "split": "train"}
+{"text": "how many pints are in 22 gallons", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "text my coworker for me and tell them the due date", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "i want you to change the ai name", "intent": "general", "source_intent": "change_ai_name", "source": "CLINC150", "split": "train"}
+{"text": "exactly what does altruism mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "use the male voice please", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "please send a text", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "display shopping list", "intent": "general", "source_intent": "shopping_list", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me what is 18 percent of $2500", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what was the total i spent at home depot last month", "intent": "general", "source_intent": "spending_history", "source": "CLINC150", "split": "train"}
+{"text": "when was i paid the last time", "intent": "general", "source_intent": "payday", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of interorganizational", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how many cs are in acquiescence", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "water is spelled how", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "how many pints are in four cups", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "define sonogram", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "please send a message to peter telling him to pick up milk", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "change accent to male british", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can i give you instructions in japanese", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "spell out potato", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "looks like someone made an unauthorized charge to nike on my account", "intent": "general", "source_intent": "report_fraud", "source": "CLINC150", "split": "train"}
+{"text": "define ataraxy", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "send a text to brooklyn with the message that i will see them later", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "move 100 dollars from checking to savings", "intent": "general", "source_intent": "transfer", "source": "CLINC150", "split": "train"}
+{"text": "is my credit score high", "intent": "general", "source_intent": "credit_score", "source": "CLINC150", "split": "train"}
+{"text": "replace my language to chinese", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "move my money please", "intent": "general", "source_intent": "transfer", "source": "CLINC150", "split": "train"}
+{"text": "help me convert feet into miles", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i would like to know the proper way to greet an adult in portuguese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "switch to male british accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "do you remember when i last changed my oil", "intent": "general", "source_intent": "last_maintenance", "source": "CLINC150", "split": "train"}
+{"text": "how do i find when my medical bill is due", "intent": "general", "source_intent": "bill_due", "source": "CLINC150", "split": "train"}
+{"text": "i prefer female voice now", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "is there enough money in my discover account for airplane tickets", "intent": "general", "source_intent": "balance", "source": "CLINC150", "split": "train"}
+{"text": "how do i change the language that your responses are delivered in", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what is 8 factorial", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "switch over to the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell out espresso", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "i want to change to male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "compose a text to mom i'll talk to you later", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how would i raise my credit spending by 2500 dollars", "intent": "general", "source_intent": "credit_limit_change", "source": "CLINC150", "split": "train"}
+{"text": "how would i go about raising my gold card limit", "intent": "general", "source_intent": "credit_limit_change", "source": "CLINC150", "split": "train"}
+{"text": "what is the definition of flange", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is 35 times 23", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can you give me instructions on how to change the oil for my car", "intent": "general", "source_intent": "oil_change_how", "source": "CLINC150", "split": "train"}
+{"text": "turn down volume", "intent": "general", "source_intent": "change_volume", "source": "CLINC150", "split": "train"}
+{"text": "send a text for me", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how many vacation hours do i have", "intent": "general", "source_intent": "pto_balance", "source": "CLINC150", "split": "train"}
+{"text": "take off fries from the shopping list", "intent": "general", "source_intent": "shopping_list_update", "source": "CLINC150", "split": "train"}
+{"text": "can you translate hello into swedish for me", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how can i show noel where i am right now", "intent": "general", "source_intent": "share_location", "source": "CLINC150", "split": "train"}
+{"text": "i accidentally bent my card, what do i do", "intent": "general", "source_intent": "damaged_card", "source": "CLINC150", "split": "train"}
+{"text": "how would i say pleased to meet you if i were japanese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what expression would i use to say i love you if i were an italian", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "change your spoken language to english", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what is 15 ounces in grams", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i need to know how to spell conscience", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what is 4 + 4", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "tell me what cyst means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is 20+ 5", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "i want to switch speaking to french", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "find what the word diaphanous mean please", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i must know my bank of america routing number", "intent": "general", "source_intent": "routing", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me how to spell manipulation", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what does \"rescind\" mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "tell me everything on my calendar for may 1", "intent": "general", "source_intent": "calendar", "source": "CLINC150", "split": "train"}
+{"text": "please convert 2 inches into meters for me", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what's left in my gas tank", "intent": "general", "source_intent": "gas", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 1 million", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "use a male voice instead", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can you talk in spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "change to a male british accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of the word lux", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "you need to change your accent to the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "spell antipathy for me", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "can you use male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is 750 divided by 5", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "tell me the conversion between tablespoons and cups", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i can't figure out how to spell superficial", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "switch from the male to the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "fix my language to spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i need to know what adumbrate means can you look it up for me now", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how can we start communicating in french rather than english", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "ai, would you kindly roll the dice", "intent": "general", "source_intent": "roll_dice", "source": "CLINC150", "split": "train"}
+{"text": "send a text message", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how many feet are in 50 yards", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what time is it right now in cst", "intent": "general", "source_intent": "time", "source": "CLINC150", "split": "train"}
+{"text": "from now on, i want you to answer me using japanese", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i wanna switch to the male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "i need to know how to spell friend", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "are you employed by someone", "intent": "general", "source_intent": "who_do_you_work_for", "source": "CLINC150", "split": "train"}
+{"text": "how would they say say goodbye in hawaii", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what does alternative mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "it turns out i have had pizza in the fridge since monday, so is it safe to eat", "intent": "general", "source_intent": "food_last", "source": "CLINC150", "split": "train"}
+{"text": "how does the dictionary spell antipathy", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "i am trying to find my credit score", "intent": "general", "source_intent": "credit_score", "source": "CLINC150", "split": "train"}
+{"text": "how many cups are in 4 quarts", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "provide assistance by setting an alarm at 8:00 and another for 11:00", "intent": "general", "source_intent": "alarm", "source": "CLINC150", "split": "train"}
+{"text": "how many meters are in 2 inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "please tell me how to ask for a taxi in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what's the conversion from inches to centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "when was your birth", "intent": "general", "source_intent": "how_old_are_you", "source": "CLINC150", "split": "train"}
+{"text": "what tasks have i yet to complete off my list", "intent": "general", "source_intent": "todo_list", "source": "CLINC150", "split": "train"}
+{"text": "i don't know how to spell circumference", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what do i usually earn in a day", "intent": "general", "source_intent": "income", "source": "CLINC150", "split": "train"}
+{"text": "send a message to mom be there soon", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "could you talk like a british male", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "your voice speed is too slow, please increase it", "intent": "general", "source_intent": "change_speed", "source": "CLINC150", "split": "train"}
+{"text": "what does discretionary mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "text alice", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how should i say hello in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how many teaspoons in a cup", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i need a room in indianapolis near the track from may 2nd through the 5th", "intent": "general", "source_intent": "book_hotel", "source": "CLINC150", "split": "train"}
+{"text": "i want you to send a text message for me", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 10294", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "translate hello to english", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how many years have you been on", "intent": "general", "source_intent": "how_old_are_you", "source": "CLINC150", "split": "train"}
+{"text": "is it safe to travel to iceland", "intent": "general", "source_intent": "travel_alert", "source": "CLINC150", "split": "train"}
+{"text": "use female voice now instead", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "i can't find my phone", "intent": "general", "source_intent": "find_phone", "source": "CLINC150", "split": "train"}
+{"text": "how many meters are in 50 feet", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell superficial", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "text someone", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what's the caloric content if you eat roast beef", "intent": "general", "source_intent": "calories", "source": "CLINC150", "split": "train"}
+{"text": "what can i make for dinner", "intent": "general", "source_intent": "meal_suggestion", "source": "CLINC150", "split": "train"}
+{"text": "do you know when my car was last looked at", "intent": "general", "source_intent": "last_maintenance", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert milliliters to ounces", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "do you know when my next electric bill is due", "intent": "general", "source_intent": "bill_due", "source": "CLINC150", "split": "train"}
+{"text": "what's the letters in 'you' word like", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "use a new accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can you help me do math", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "the reservation i created is not necessary anymore", "intent": "general", "source_intent": "cancel_reservation", "source": "CLINC150", "split": "train"}
+{"text": "do you know how much i owe on my cable bill", "intent": "general", "source_intent": "bill_balance", "source": "CLINC150", "split": "train"}
+{"text": "is it possible to get a table for 4 at the village inn around 10am", "intent": "general", "source_intent": "restaurant_reservation", "source": "CLINC150", "split": "train"}
+{"text": "i want an alarm set up", "intent": "general", "source_intent": "alarm", "source": "CLINC150", "split": "train"}
+{"text": "definition of zesty", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "talker faster please", "intent": "general", "source_intent": "change_speed", "source": "CLINC150", "split": "train"}
+{"text": "what is 10 ounces in grams", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "do you know what calumny means  please look it up for me", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "please change the language that you are responding in", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "please tell me your date of birth", "intent": "general", "source_intent": "how_old_are_you", "source": "CLINC150", "split": "train"}
+{"text": "tell me how to convert grams into ounces", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is 1/2 times 5/8", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what do you do if your luggage is missing", "intent": "general", "source_intent": "lost_luggage", "source": "CLINC150", "split": "train"}
+{"text": "i wanna learn a phrase in russian", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how many times can 12 go into 600", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "convert inches to centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what's the song they are playing for us right now", "intent": "general", "source_intent": "what_song", "source": "CLINC150", "split": "train"}
+{"text": "translate hello in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "affiliate's definition is what", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is 5 x 4", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "say it one more time", "intent": "general", "source_intent": "repeat", "source": "CLINC150", "split": "train"}
+{"text": "in nashville, i need a rental car booked", "intent": "general", "source_intent": "car_rental", "source": "CLINC150", "split": "train"}
+{"text": "what is good riddance mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what would four inches be in centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what does the word abjure mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "when did you originate", "intent": "general", "source_intent": "how_old_are_you", "source": "CLINC150", "split": "train"}
+{"text": "send a text message to chris and ask what he wants to eat for dinner", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "please use male voice instead", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "is there anyone available to help pay an internet bill", "intent": "general", "source_intent": "pay_bill", "source": "CLINC150", "split": "train"}
+{"text": "i would like you to put a stop on my bank account", "intent": "general", "source_intent": "freeze_account", "source": "CLINC150", "split": "train"}
+{"text": "what's the usual time for tuna casserole", "intent": "general", "source_intent": "cook_time", "source": "CLINC150", "split": "train"}
+{"text": "what are the sorts of things i can ask you about", "intent": "general", "source_intent": "what_can_i_ask_you", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert pounds to kilos", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "when did i last have my car fixed", "intent": "general", "source_intent": "last_maintenance", "source": "CLINC150", "split": "train"}
+{"text": "how many tablespoons and teaspoons is one cup", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "provide me with ideas of things we can do in charlotte", "intent": "general", "source_intent": "travel_suggestion", "source": "CLINC150", "split": "train"}
+{"text": "what is the time now", "intent": "general", "source_intent": "time", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me what dirge means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how many square feet is a 13 by 74 room", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what's ten times eight", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "give me the meaning of alternative", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how would you convert yards to inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i want to see paris will i need an international visa", "intent": "general", "source_intent": "international_visa", "source": "CLINC150", "split": "train"}
+{"text": "switch to a different accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "add twelve and twelve please", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is the proper way to convert centimeters into inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "define flange", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is the correct way to say 'i am a visitor' in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "in aiken, get me a rental for may 12 to may 16", "intent": "general", "source_intent": "car_rental", "source": "CLINC150", "split": "train"}
+{"text": "please tell me where my phone is", "intent": "general", "source_intent": "find_phone", "source": "CLINC150", "split": "train"}
+{"text": "my chase card expires on what date", "intent": "general", "source_intent": "expiration_date", "source": "CLINC150", "split": "train"}
+{"text": "what is 10 ounces in grams, please", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is thank you in spanish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "if you can do accents, i want to hear you talk like david bowie", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is 10000 divided by 20", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "text mary and tell them i'm on my way", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how many miles can i drive before changing my oil", "intent": "general", "source_intent": "oil_change_when", "source": "CLINC150", "split": "train"}
+{"text": "how do they say goodbye in hawaii", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what does tertiary mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what's the count of vacation days i have left", "intent": "general", "source_intent": "pto_balance", "source": "CLINC150", "split": "train"}
+{"text": "tell me what monstrosity means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how many inches and centimeters would i need if i had 10 feet of something", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how many cups in a quart", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is let it be mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "can you convert 2 inches into meters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how much is 50 plus 756", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how can i spell avocado", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what's the next holiday", "intent": "general", "source_intent": "next_holiday", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert ounces to pounds", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "has ruby tuesday got good reviews", "intent": "general", "source_intent": "restaurant_reviews", "source": "CLINC150", "split": "train"}
+{"text": "how to solve this math problem", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "is there an easy way to change feet into inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "tell me how many p's are in apple", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "please stop calling me dave, my name's bob", "intent": "general", "source_intent": "change_user_name", "source": "CLINC150", "split": "train"}
+{"text": "what questions are permissible", "intent": "general", "source_intent": "what_can_i_ask_you", "source": "CLINC150", "split": "train"}
+{"text": "tell me what alternative means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "text message chris and say i love you", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "would you unsync the phone now please", "intent": "general", "source_intent": "sync_device", "source": "CLINC150", "split": "train"}
+{"text": "can you calculate 18 divided by 45", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is break a leg mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how many times does 8 go into 2000", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how would i go about converting inches to yards", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "can i eat the eggs i've had in the fridge since 2/21", "intent": "general", "source_intent": "food_last", "source": "CLINC150", "split": "train"}
+{"text": "give a text to my cousin linda that says happy birthday", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "can you do a math problem", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "let me know how to get to the starbucks nearby", "intent": "general", "source_intent": "directions", "source": "CLINC150", "split": "train"}
+{"text": "i want to hear from you in german", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what is hello in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "i need to know my rewards balance on my discover card", "intent": "general", "source_intent": "rewards_balance", "source": "CLINC150", "split": "train"}
+{"text": "restore your original settings, please", "intent": "general", "source_intent": "reset_settings", "source": "CLINC150", "split": "train"}
+{"text": "please change your accent to the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is the antilog of 365", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can you please speed up your speech settings", "intent": "general", "source_intent": "change_speed", "source": "CLINC150", "split": "train"}
+{"text": "the definition of affiliate is", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how many crows are in 10 murders", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what does zesty mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how do i say hello in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "i don't know how to spell mississippi", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "i would like to find out if macaroni grill will be busy around 7:00 pm", "intent": "general", "source_intent": "how_busy", "source": "CLINC150", "split": "train"}
+{"text": "how do i go about renting a car", "intent": "general", "source_intent": "car_rental", "source": "CLINC150", "split": "train"}
+{"text": "flip a coin, you win with heads", "intent": "general", "source_intent": "flip_coin", "source": "CLINC150", "split": "train"}
+{"text": "text josh and tell him i need a delivery", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "i need to know my present gps coordinates", "intent": "general", "source_intent": "current_location", "source": "CLINC150", "split": "train"}
+{"text": "how many miles is five kilometers", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "if i were english how would i say subway", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "have you the time", "intent": "general", "source_intent": "time", "source": "CLINC150", "split": "train"}
+{"text": "how do i say thank you in japanese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "i need to know whether you are a cat or dog person", "intent": "general", "source_intent": "do_you_have_pets", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert pounds to kilograms", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is the definition of valor", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "give me the definition of ajar", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me how i would say, 'more bread please' in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "please put milk on my list i just used the last of it", "intent": "general", "source_intent": "shopping_list_update", "source": "CLINC150", "split": "train"}
+{"text": "what's the definition of analogy", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i want to send a text message to", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "who would you say your employer is", "intent": "general", "source_intent": "who_do_you_work_for", "source": "CLINC150", "split": "train"}
+{"text": "how do they say \"what's up\" in chinese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how many quarts are in a gallon", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "bella needs to be called", "intent": "general", "source_intent": "make_call", "source": "CLINC150", "split": "train"}
+{"text": "what's the meaning of emulsify", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "go ahead and switch to the male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me what 30% off 279 is", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "tell me what the word die means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how long to cook a frozen pizza", "intent": "general", "source_intent": "cook_time", "source": "CLINC150", "split": "train"}
+{"text": "do a british male accent only", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can you swap to male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is the right way to spell superficial", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "can you send a text for me", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "i'm called tim", "intent": "general", "source_intent": "change_user_name", "source": "CLINC150", "split": "train"}
+{"text": "how long is the chicken gonna take", "intent": "general", "source_intent": "cook_time", "source": "CLINC150", "split": "train"}
+{"text": "what do you mix to make a chocolate cake", "intent": "general", "source_intent": "ingredients_list", "source": "CLINC150", "split": "train"}
+{"text": "i need to switch to the male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me what 30% off 279 is, please", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "please help me locate my phone", "intent": "general", "source_intent": "find_phone", "source": "CLINC150", "split": "train"}
+{"text": "what is the sum of 3 plus 5", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what's affiliate definition", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "start a new text to maureen and tell her i go mom's christmas present", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "text nick and tell him the car's ready", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "can you verify my reservation under steve for friendly's", "intent": "general", "source_intent": "confirm_reservation", "source": "CLINC150", "split": "train"}
+{"text": "please speak german to me from now on", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "can you do a british male accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "how much can i spend wth my visa", "intent": "general", "source_intent": "credit_limit", "source": "CLINC150", "split": "train"}
+{"text": "why did my card not get accepted", "intent": "general", "source_intent": "card_declined", "source": "CLINC150", "split": "train"}
+{"text": "dial lisa's cell phone number", "intent": "general", "source_intent": "make_call", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell guerrilla", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "let's change the language for you", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "can you convert millimeters to centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what date is tomorrow", "intent": "general", "source_intent": "date", "source": "CLINC150", "split": "train"}
+{"text": "i need you to translate the sentence, 'we will be there soon' into portuguese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how do they say \"where's the bathroom\" in spanish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "can you talk to me in chinese", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what are four inches in centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how do they say \"i love you\" in japanese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "go ahead and change your accent to the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is 20 ounces in grams, please", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how do you say i need coffee in dutch", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how can i say thank you in spanish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what is 78 times 85", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can you help me solve a math problem", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "i'd like to know this song's name", "intent": "general", "source_intent": "what_song", "source": "CLINC150", "split": "train"}
+{"text": "what is 13 times 45", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "i need to switch the language for your responses", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "how many kilos are in 20 pounds", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how do you say please in arabic", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "i want you to speak more slowly to me", "intent": "general", "source_intent": "change_speed", "source": "CLINC150", "split": "train"}
+{"text": "what is 63 percent of 145", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "spell \"requisite\" for me", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "i had a list of reminders what were they", "intent": "general", "source_intent": "reminder", "source": "CLINC150", "split": "train"}
+{"text": "tell me the complete spelling of definitely", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "would you change your accent to the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can you switch to the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell friend", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what is the meeting schedule today", "intent": "general", "source_intent": "meeting_schedule", "source": "CLINC150", "split": "train"}
+{"text": "i am changing over to italian now", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what is 2 inches in meters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what might the meaning of altruism be", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert miles to kilometers", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "read me the definition of ajar", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "tell me the definition of the word redemption", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "can you find a recipe on how to make chow mein", "intent": "general", "source_intent": "recipe", "source": "CLINC150", "split": "train"}
+{"text": "how do you say thank you in german", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what's 12 feet in meters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is the definition of didactic", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what do you get if you divide 3 by 2", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what does the word ataraxy mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i'd like to make a payment on my credit card bill", "intent": "general", "source_intent": "pay_bill", "source": "CLINC150", "split": "train"}
+{"text": "verify that i have reservations at chilis for john doe", "intent": "general", "source_intent": "confirm_reservation", "source": "CLINC150", "split": "train"}
+{"text": "i need you to help me with some math if you can", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how do i say 'hotel' in finnish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "spell potato", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "can you text mary and tell them it's ready", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell out newspaper", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "look up qat please", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i just got this new job but i need help with my 401k rollover", "intent": "general", "source_intent": "rollover_401k", "source": "CLINC150", "split": "train"}
+{"text": "convert inch to cm", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "is my visa card's apr decent", "intent": "general", "source_intent": "apr", "source": "CLINC150", "split": "train"}
+{"text": "what's 10 inches in centimeters and millimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i want to hear a male british accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "i want to switch out of whisper mode", "intent": "general", "source_intent": "whisper_mode", "source": "CLINC150", "split": "train"}
+{"text": "what's 3 plus 3", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "go passed the song now", "intent": "general", "source_intent": "next_song", "source": "CLINC150", "split": "train"}
+{"text": "how long will it take me to get to phoenix", "intent": "general", "source_intent": "distance", "source": "CLINC150", "split": "train"}
+{"text": "how would i say hello if i were swedish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "i would like to have language set to spanish, please", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "when did my car get looked at last", "intent": "general", "source_intent": "last_maintenance", "source": "CLINC150", "split": "train"}
+{"text": "what is 250 times 118 times 9", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "is the traffic bad at 5:00 if i'm going to the mall", "intent": "general", "source_intent": "traffic", "source": "CLINC150", "split": "train"}
+{"text": "when am i paid", "intent": "general", "source_intent": "payday", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of telepathy", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "please check the pressure in my tires", "intent": "general", "source_intent": "tire_pressure", "source": "CLINC150", "split": "train"}
+{"text": "please tell me if a coin lands on tails", "intent": "general", "source_intent": "flip_coin", "source": "CLINC150", "split": "train"}
+{"text": "please give me a reminder", "intent": "general", "source_intent": "reminder_update", "source": "CLINC150", "split": "train"}
+{"text": "what is your creation date", "intent": "general", "source_intent": "how_old_are_you", "source": "CLINC150", "split": "train"}
+{"text": "i don't know how to spell anethesia", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "whats the definition of poor", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i want to put you in a different language", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "give me the spelling of potato", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what does 6 x 1 equal", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of flange", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "is \"rescind\" a word of positive connotation", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "can you make a reservation at michael's", "intent": "general", "source_intent": "accept_reservations", "source": "CLINC150", "split": "train"}
+{"text": "please send ann a text and tell her i will be home in 20 minutes", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "can i use sour cream instead of yogurt", "intent": "general", "source_intent": "ingredient_substitution", "source": "CLINC150", "split": "train"}
+{"text": "can you change your language to japanese", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i am unable to remember what my pin is for my bank of america checking account", "intent": "general", "source_intent": "pin_change", "source": "CLINC150", "split": "train"}
+{"text": "tell me how many a's are in magical", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "i'm looking for a roundtrip flight from aaf to dia for february 23rd to february 28th", "intent": "general", "source_intent": "book_flight", "source": "CLINC150", "split": "train"}
+{"text": "how many weeks are in 3 months", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "help me unblock my account", "intent": "general", "source_intent": "account_blocked", "source": "CLINC150", "split": "train"}
+{"text": "please use male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "use male voice now", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "find that song that goes something like i'm hooked on a feeling", "intent": "general", "source_intent": "play_music", "source": "CLINC150", "split": "train"}
+{"text": "what's the deal with my health care", "intent": "general", "source_intent": "insurance", "source": "CLINC150", "split": "train"}
+{"text": "change your language setting to german", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what is 3/4 of 18", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "i am going to switch to greek", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i need your language setting to be russian now", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i don't know how to spell drought", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "how many centimeters are one inch", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "who manufactured you", "intent": "general", "source_intent": "who_made_you", "source": "CLINC150", "split": "train"}
+{"text": "what is 1 fifth times 2 fifths", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "send a text to someone", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what is 7 x 7", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how is hello said in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what is that song that's playing", "intent": "general", "source_intent": "what_song", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell asian", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "send chris a text message that says stop for milk on your way home", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how do you say i'm hungry in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how do vietnameses people say hello", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how do i change inches to centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me how many points i have on my kohls card", "intent": "general", "source_intent": "rewards_balance", "source": "CLINC150", "split": "train"}
+{"text": "are you a real life person", "intent": "general", "source_intent": "are_you_a_bot", "source": "CLINC150", "split": "train"}
+{"text": "what is the equivalent of, 'life is good' in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how can you convert miles to kilometers", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "can you ping priest chris with a text and send the following confession", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "can you translate i have to go pee into korean for me", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what is 78 times 81 minus 5", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is the highway mpg on this car", "intent": "general", "source_intent": "mpg", "source": "CLINC150", "split": "train"}
+{"text": "forget it, i do not need it anymore", "intent": "general", "source_intent": "cancel", "source": "CLINC150", "split": "train"}
+{"text": "what is 10 + 20", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "please use a male voice when speaking", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me what 80 divided buy 4 is", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how do i direct deposit my paycheck", "intent": "general", "source_intent": "direct_deposit", "source": "CLINC150", "split": "train"}
+{"text": "text sal and tell them hi", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "pay my mortgage from my checkings accounts", "intent": "general", "source_intent": "pay_bill", "source": "CLINC150", "split": "train"}
+{"text": "can i convert my credit card points to milage", "intent": "general", "source_intent": "redeem_rewards", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell antipathy", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "translate for me hello into french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "look up zesty in dictionary", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "text tony and invite him to my party next saturday", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "i'm at home, so where is the closest starbucks", "intent": "general", "source_intent": "directions", "source": "CLINC150", "split": "train"}
+{"text": "what is 1785 minus 334 minus 87 plus 374 minus 400 plus 17", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "i need you to your volume", "intent": "general", "source_intent": "change_volume", "source": "CLINC150", "split": "train"}
+{"text": "if i have four inches, how many centimeters is that", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "please respond to me in spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "alter your language to french", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "text billy and tell him to be at monday's meeting at 3pm", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how many centimeters are in 5 yards", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i wanna know my current location", "intent": "general", "source_intent": "current_location", "source": "CLINC150", "split": "train"}
+{"text": "whats 5 feet in inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "can you read my gas level", "intent": "general", "source_intent": "gas", "source": "CLINC150", "split": "train"}
+{"text": "how do i change pounds into kilograms", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "can you speak like a british dude", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what kind of outlets do they use in z", "intent": "general", "source_intent": "plug_type", "source": "CLINC150", "split": "train"}
+{"text": "whisper mode off", "intent": "general", "source_intent": "whisper_mode", "source": "CLINC150", "split": "train"}
+{"text": "i would appreciate it if you could talk to me in french", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "now use male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what's the meaning of affiliate", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how can i change inches into meters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "when should oil be changed in my car", "intent": "general", "source_intent": "oil_change_when", "source": "CLINC150", "split": "train"}
+{"text": "please send a text message to natalie for me", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how many teaspoons are in a half a cup", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what's the total amount i've spent eating out in the last two weeks", "intent": "general", "source_intent": "spending_history", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of hyperactive", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "for my water and electricity, how much is the bill", "intent": "general", "source_intent": "bill_balance", "source": "CLINC150", "split": "train"}
+{"text": "if i win 200000 how do i split it 7 ways", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can you translate cat into russian for me", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what is 1 million twelve hundred divided by 400 thousand", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of stupendous", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is the definition of incomprehensible", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how many inches are in 5 feet", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what's 8 ounces in cups", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how can i say not now in spanish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "i wonder how many points i have earned with my bank of america card", "intent": "general", "source_intent": "rewards_balance", "source": "CLINC150", "split": "train"}
+{"text": "help me to understand the conversion between tablespoons and teaspoons", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "why hello", "intent": "general", "source_intent": "greeting", "source": "CLINC150", "split": "train"}
+{"text": "how do i spell catheter", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "can i use yogurt in place of sour cream", "intent": "general", "source_intent": "ingredient_substitution", "source": "CLINC150", "split": "train"}
+{"text": "i'd like to turn up the volume", "intent": "general", "source_intent": "change_volume", "source": "CLINC150", "split": "train"}
+{"text": "what is 3 to the 6th power", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "will you help me with a math problem", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what's the currency conversion between rubles and yen", "intent": "general", "source_intent": "exchange_rate", "source": "CLINC150", "split": "train"}
+{"text": "i want to know what the word discomfit means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "can you do algebra", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "does this car get good mpg in the city", "intent": "general", "source_intent": "mpg", "source": "CLINC150", "split": "train"}
+{"text": "what would be the conversion between tablespoons and teaspoons", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what the heck is qat", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i wanna know the gad i need to fill this car up with", "intent": "general", "source_intent": "gas_type", "source": "CLINC150", "split": "train"}
+{"text": "can you spell water", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert feet to inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell sanguine", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "buying qtips today, my card got declined at walmart", "intent": "general", "source_intent": "card_declined", "source": "CLINC150", "split": "train"}
+{"text": "can you spell \"diatribe\" for me", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what is 4 + 7", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "i want to disconnect the current connection to my phone", "intent": "general", "source_intent": "sync_device", "source": "CLINC150", "split": "train"}
+{"text": "send a text to ashley and ask her what she wants to do for supper", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "text bill and tell him i'll be 30 minutes late", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how do i say you're welcome in chinese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "i don't know how to spell apparently", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "the word is happiness; how many a's can you find in that word", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what is the average time to get to walmart in mays landing", "intent": "general", "source_intent": "distance", "source": "CLINC150", "split": "train"}
+{"text": "what is an anachronism", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how many centimeters are in 4 inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "text my dad for me and tell them i love you", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what is your birthday again", "intent": "general", "source_intent": "how_old_are_you", "source": "CLINC150", "split": "train"}
+{"text": "please let me know what my current bank balance is", "intent": "general", "source_intent": "balance", "source": "CLINC150", "split": "train"}
+{"text": "please help with my math", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "tell me a fun fact about tigers", "intent": "general", "source_intent": "fun_fact", "source": "CLINC150", "split": "train"}
+{"text": "what is 60 percent off of 350 dollars", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "where i can use word \"rescind", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "is it possible for you to use the whisper voice", "intent": "general", "source_intent": "whisper_mode", "source": "CLINC150", "split": "train"}
+{"text": "make your accent the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is 2 + 2", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what do i need to make chicken salad", "intent": "general", "source_intent": "ingredients_list", "source": "CLINC150", "split": "train"}
+{"text": "create a text message to", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how does one say thank you in spanish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how many meters are in 10 millimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i would like to reserve a hotel room that accomodates 10 people from monday to tuesday in manhattan", "intent": "general", "source_intent": "book_hotel", "source": "CLINC150", "split": "train"}
+{"text": "what are some trivia questions about lebron james", "intent": "general", "source_intent": "fun_fact", "source": "CLINC150", "split": "train"}
+{"text": "submit a request for pto for the dates may 5th to the 12th", "intent": "general", "source_intent": "pto_request", "source": "CLINC150", "split": "train"}
+{"text": "i need to know how to spell xylophone", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "read me a step by step guide on jump starting cars", "intent": "general", "source_intent": "jump_start", "source": "CLINC150", "split": "train"}
+{"text": "switch over from female to the male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "how many tablespoons are in three cups", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is three quarters of one sixth", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can we talk in french", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me the date today", "intent": "general", "source_intent": "date", "source": "CLINC150", "split": "train"}
+{"text": "change the native language", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "look up the ratings for olive garden", "intent": "general", "source_intent": "restaurant_reviews", "source": "CLINC150", "split": "train"}
+{"text": "what is the cost of water and electric this month", "intent": "general", "source_intent": "bill_balance", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of word \"rescind", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what's the spelling of multimedia", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "how much have i lately spent on eating out", "intent": "general", "source_intent": "spending_history", "source": "CLINC150", "split": "train"}
+{"text": "please share the definition of episcopalian", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "can you show me the dictionary definition of ajar", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "can i start talking to you in spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "please turn on whisper voice", "intent": "general", "source_intent": "whisper_mode", "source": "CLINC150", "split": "train"}
+{"text": "what is 900 times 8", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is the definition of intelligent", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how much vacation time have i accrued", "intent": "general", "source_intent": "pto_balance", "source": "CLINC150", "split": "train"}
+{"text": "i need you to text someone for me", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "i wanna buy a pair of shoes online now", "intent": "general", "source_intent": "order", "source": "CLINC150", "split": "train"}
+{"text": "define qat for me", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i can't use my card because it is broken", "intent": "general", "source_intent": "damaged_card", "source": "CLINC150", "split": "train"}
+{"text": "who engineered you", "intent": "general", "source_intent": "who_made_you", "source": "CLINC150", "split": "train"}
+{"text": "what phrase means goodbye in hawaii", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "can you give the definition of deiscretionary", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert ounces to kilos", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "roll a 7 sided dice", "intent": "general", "source_intent": "roll_dice", "source": "CLINC150", "split": "train"}
+{"text": "could you tell me what 30% off 235 is, please", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is 80980 + 098098 + 80980 + 1243", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can you send a text to my mother irene and tell her i love her", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "can you translate milk into spanish for me", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what amount of millimeters are in 50 kilometers", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "hey just take off everything from my todo list", "intent": "general", "source_intent": "todo_list_update", "source": "CLINC150", "split": "train"}
+{"text": "what is 2/3 x 1/9", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "communicate via text to", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how would i say love in french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "help me with math", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "go past this song", "intent": "general", "source_intent": "next_song", "source": "CLINC150", "split": "train"}
+{"text": "where did you live before here", "intent": "general", "source_intent": "where_are_you_from", "source": "CLINC150", "split": "train"}
+{"text": "i wanna know how many teaspoons are in a tablespoon", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i want your language changed to chinese", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "would you say you are working for me", "intent": "general", "source_intent": "who_do_you_work_for", "source": "CLINC150", "split": "train"}
+{"text": "i need everything on my shopping list to be ordered", "intent": "general", "source_intent": "order", "source": "CLINC150", "split": "train"}
+{"text": "what country were you made", "intent": "general", "source_intent": "where_are_you_from", "source": "CLINC150", "split": "train"}
+{"text": "i need a replacement phone charger ordered online", "intent": "general", "source_intent": "order", "source": "CLINC150", "split": "train"}
+{"text": "how many kilos are in 25 pounds", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 144", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how would i say i love you if i were french", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what organization do you work for", "intent": "general", "source_intent": "who_do_you_work_for", "source": "CLINC150", "split": "train"}
+{"text": "i need for you to change your accent to the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what do i do for a dead car battery", "intent": "general", "source_intent": "jump_start", "source": "CLINC150", "split": "train"}
+{"text": "i want us to speak to each other in spanish from now on", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what transactions did i make yesterday at the flea market", "intent": "general", "source_intent": "transactions", "source": "CLINC150", "split": "train"}
+{"text": "what's the definition of patriarchy", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what does \"money\" mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is the correct spelling for antipathy", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what will the date be in 64 days", "intent": "general", "source_intent": "date", "source": "CLINC150", "split": "train"}
+{"text": "convert 2 inches to meters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is the proper way to spell diamond", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "how were you made", "intent": "general", "source_intent": "who_made_you", "source": "CLINC150", "split": "train"}
+{"text": "definition of anachronism", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how long until i have to replace my tires", "intent": "general", "source_intent": "tire_change", "source": "CLINC150", "split": "train"}
+{"text": "that is not the case", "intent": "general", "source_intent": "no", "source": "CLINC150", "split": "train"}
+{"text": "tell me how to say, 'it is a beautiful morning' in italian", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "text my doctor and tell him it happened again", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "i need to know what 75 plus 43 is", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "i want to text natalie", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "can you get me a table for 4 at steve's", "intent": "general", "source_intent": "restaurant_reservation", "source": "CLINC150", "split": "train"}
+{"text": "how do i convert inches and centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what's the tire pressure of my car", "intent": "general", "source_intent": "tire_pressure", "source": "CLINC150", "split": "train"}
+{"text": "text my wife and tell her i'm divorcing her", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "please change to the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "alter your language choice to dutch", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "describe the meaning of \"dog", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "change language setting to english", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i need to know how to convert liters into pints", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how would you say can i borrow five dollars in portuguese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "when's the next day off coming up", "intent": "general", "source_intent": "next_holiday", "source": "CLINC150", "split": "train"}
+{"text": "what is 2+2", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is the weather going to be like today", "intent": "general", "source_intent": "weather", "source": "CLINC150", "split": "train"}
+{"text": "i don't know how to answer to that", "intent": "general", "source_intent": "maybe", "source": "CLINC150", "split": "train"}
+{"text": "what is inches in centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of supercede", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "please provide the square root of 36", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how many kilos are in 150 pounds", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "can you speak to me using japanese", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "let's hear the definition of iridium", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "where should i go out for food to", "intent": "general", "source_intent": "restaurant_suggestion", "source": "CLINC150", "split": "train"}
+{"text": "please tell me how to submit a vacation request", "intent": "general", "source_intent": "pto_request", "source": "CLINC150", "split": "train"}
+{"text": "send a message to natalie in the form of a text", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what is the conversion of inches to centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "translate hello into french for me", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 80", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how can i adjust the spoken language", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what’s the answer to 5-6=", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "please speak to me in chinese", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i want to know the definition of discretionary", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what are some of sweden's best sights", "intent": "general", "source_intent": "travel_suggestion", "source": "CLINC150", "split": "train"}
+{"text": "speak in a woman's voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 10500", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "you should respond in english", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i'd like to schedule a tire inspection", "intent": "general", "source_intent": "schedule_maintenance", "source": "CLINC150", "split": "train"}
+{"text": "what is 4 x 4", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is the conversion between tablespoons and cups", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "is it possible to lower my credit score by doing this", "intent": "general", "source_intent": "improve_credit_score", "source": "CLINC150", "split": "train"}
+{"text": "help me learn something intriguing about turtles", "intent": "general", "source_intent": "fun_fact", "source": "CLINC150", "split": "train"}
+{"text": "what is 38% of 389209", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how many kilos are in 100 pounds", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "please start using female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "tell me the meaning of alternative", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what's the routing number for my bank of the west account", "intent": "general", "source_intent": "routing", "source": "CLINC150", "split": "train"}
+{"text": "please remind me later", "intent": "general", "source_intent": "reminder_update", "source": "CLINC150", "split": "train"}
+{"text": "what is 20 + 20", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "i need to know how to spell superficial", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "do i have watering the plants on my to do list", "intent": "general", "source_intent": "todo_list", "source": "CLINC150", "split": "train"}
+{"text": "is there an option to change the language", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "start a new text", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what is the correct spelling of judgment", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "subtract 100 from 12", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how many tablespoons are in a cup", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what does ataraxy mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is 10 to the 12th power", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "i need to change my speaking to spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "is there a way to change the voice to male", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "how do they say \"who is your father\" in german", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what is 25 percent of 6999", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can you change the way you talk to a male british voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "try a male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is 10 + 10", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "tell me where you're made", "intent": "general", "source_intent": "where_are_you_from", "source": "CLINC150", "split": "train"}
+{"text": "who sang this song", "intent": "general", "source_intent": "what_song", "source": "CLINC150", "split": "train"}
+{"text": "can i get a new pet insurance plan", "intent": "general", "source_intent": "insurance_change", "source": "CLINC150", "split": "train"}
+{"text": "what would five pounds be in kilos", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how much money is the state going to take from me for taxes", "intent": "general", "source_intent": "taxes", "source": "CLINC150", "split": "train"}
+{"text": "show me how i can get a new credit card", "intent": "general", "source_intent": "new_card", "source": "CLINC150", "split": "train"}
+{"text": "how many es are in receiving", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what is the sum of 8 + 3", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how do you say goodbye in spanish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how can i report fraudulent charges on my card", "intent": "general", "source_intent": "report_fraud", "source": "CLINC150", "split": "train"}
+{"text": "what is the area of a 20 x 20 room", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 2784", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how do i convert tablespoons to cups", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i need a 401k rolled over to my brand new job", "intent": "general", "source_intent": "rollover_401k", "source": "CLINC150", "split": "train"}
+{"text": "what's the amount of vacation days i've taken", "intent": "general", "source_intent": "pto_used", "source": "CLINC150", "split": "train"}
+{"text": "would you please get your accent changed to the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of sixteen", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is six divided by 16", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "please cross off schedule acupuncture appointment off of the to do list", "intent": "general", "source_intent": "todo_list_update", "source": "CLINC150", "split": "train"}
+{"text": "what does saffron mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is 20 times 20 times 30", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can you see if my order was delivered", "intent": "general", "source_intent": "order_status", "source": "CLINC150", "split": "train"}
+{"text": "what is the definition of altruism", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is the definition of zesty", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "show me something funny about food", "intent": "general", "source_intent": "tell_joke", "source": "CLINC150", "split": "train"}
+{"text": "i'd like a reservation for 2 at olive garden for 5 pm today", "intent": "general", "source_intent": "restaurant_reservation", "source": "CLINC150", "split": "train"}
+{"text": "start talking in spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of the word slander", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is meant by defense", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "make your preferred language english", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what is 55 times 300", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "tell me what flange means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i need to know what is 85% of $1500", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how do i convert four inches into centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i want to know how to correctly spell cemetery", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "that is a completely false statement", "intent": "general", "source_intent": "no", "source": "CLINC150", "split": "train"}
+{"text": "create a pto request for march 21st to march 26th", "intent": "general", "source_intent": "pto_request", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me the definition of sucrose", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i am going to need a block put on my chase account right away", "intent": "general", "source_intent": "freeze_account", "source": "CLINC150", "split": "train"}
+{"text": "what is 20% of a thousand", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "please change your language setting to spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "i would like to know my income", "intent": "general", "source_intent": "income", "source": "CLINC150", "split": "train"}
+{"text": "use male voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "at target trying to buy a mug and my card was declined", "intent": "general", "source_intent": "card_declined", "source": "CLINC150", "split": "train"}
+{"text": "let's go over the list of items on the to do list just to be sure we got it all", "intent": "general", "source_intent": "todo_list", "source": "CLINC150", "split": "train"}
+{"text": "define zesty", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert millimeters to decimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "define thoroughbred", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "if you were getting a pet, would you get a cat or would you get a dog", "intent": "general", "source_intent": "do_you_have_pets", "source": "CLINC150", "split": "train"}
+{"text": "how long should i expect beef stroganoff to prepare", "intent": "general", "source_intent": "cook_time", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell antithesis", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "when was my last car service date", "intent": "general", "source_intent": "last_maintenance", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of realism", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "is my w2 available at the post office", "intent": "general", "source_intent": "w2", "source": "CLINC150", "split": "train"}
+{"text": "i need to change the language to french", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "pair my phone please", "intent": "general", "source_intent": "sync_device", "source": "CLINC150", "split": "train"}
+{"text": "let sal know by text i will be attending", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "text paul and ask him what time the cookout is on saturday", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what do you call a subway if you were english", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "please add 456 and 781 for me", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "alert my bank and let them know that i'm travelling to brussels", "intent": "general", "source_intent": "travel_notification", "source": "CLINC150", "split": "train"}
+{"text": "what do people say about village inn", "intent": "general", "source_intent": "restaurant_reviews", "source": "CLINC150", "split": "train"}
+{"text": "what is 90908 divided by 30890", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what spanish word means hello", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "do you know how many o's are in honor", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "how do i cash the reward for city", "intent": "general", "source_intent": "redeem_rewards", "source": "CLINC150", "split": "train"}
+{"text": "please use your female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what words would i use to tell someone i am lost if i were japanese", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "share my gps coordinates with my mother", "intent": "general", "source_intent": "share_location", "source": "CLINC150", "split": "train"}
+{"text": "use one of your male voices", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "i want you to change your accent to the male british one", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what is the meaning of altruism", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "find an uber for two passengers we are going to the airport in toledo", "intent": "general", "source_intent": "uber", "source": "CLINC150", "split": "train"}
+{"text": "please respond in english", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what methods can i use to improve my credit score", "intent": "general", "source_intent": "improve_credit_score", "source": "CLINC150", "split": "train"}
+{"text": "nigeria is in which time zone", "intent": "general", "source_intent": "timezone", "source": "CLINC150", "split": "train"}
+{"text": "how many carry ons can i take on a flight with virgin airlines to vancouver bc", "intent": "general", "source_intent": "carry_on", "source": "CLINC150", "split": "train"}
+{"text": "i need to find a nice hotel with solid reviews in seattle", "intent": "general", "source_intent": "book_hotel", "source": "CLINC150", "split": "train"}
+{"text": "what's the meaning of a fortnight", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how much is 10kg in pounds and ounces", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "tell me where my luggage is", "intent": "general", "source_intent": "lost_luggage", "source": "CLINC150", "split": "train"}
+{"text": "please text nancy and give them the message that i am on vacation", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what is an ataraxy", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "is it possible to only talk in spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "convert cm to inch", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how long does cottage cheese keep in the fridge", "intent": "general", "source_intent": "food_last", "source": "CLINC150", "split": "train"}
+{"text": "what is the sum of 10 plus 5", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me what 30% off 235 is, please", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "compose text message", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how many ounces are in a cup", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what should i know about the carry on policy for american", "intent": "general", "source_intent": "carry_on", "source": "CLINC150", "split": "train"}
+{"text": "how do germans say goodnight", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "send a text message to alice", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what is 34 times 80908", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is 005 percent of 1 percent", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "please change accent to british male", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "do i need to pay for delta carry on", "intent": "general", "source_intent": "carry_on", "source": "CLINC150", "split": "train"}
+{"text": "text christopher and tell him i will stop by", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "i think my account is block but i am not sure why", "intent": "general", "source_intent": "account_blocked", "source": "CLINC150", "split": "train"}
+{"text": "remind me to call the vet tomorrow", "intent": "general", "source_intent": "reminder_update", "source": "CLINC150", "split": "train"}
+{"text": "please change your accent to a british male", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "how much have i spent on books recently", "intent": "general", "source_intent": "spending_history", "source": "CLINC150", "split": "train"}
+{"text": "is my calendar free next sunday", "intent": "general", "source_intent": "calendar", "source": "CLINC150", "split": "train"}
+{"text": "can you give me a thai meal suggestion, please", "intent": "general", "source_intent": "meal_suggestion", "source": "CLINC150", "split": "train"}
+{"text": "tell me how to say hello in spanish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "sorry, can you speak a little quicker, please", "intent": "general", "source_intent": "change_speed", "source": "CLINC150", "split": "train"}
+{"text": "what is 213 times 3", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "tell me how to change the oil in 2014 odyssey", "intent": "general", "source_intent": "oil_change_how", "source": "CLINC150", "split": "train"}
+{"text": "can you share something interesting about world war one", "intent": "general", "source_intent": "fun_fact", "source": "CLINC150", "split": "train"}
+{"text": "how much have i spent recently", "intent": "general", "source_intent": "spending_history", "source": "CLINC150", "split": "train"}
+{"text": "i'd like to know how to spell cemetary", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "i want to change what accent you use", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "tell me what the word bounty means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what is the conversion for pints to quarts", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how many e's are in sesame", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "where am i right now, location wise", "intent": "general", "source_intent": "current_location", "source": "CLINC150", "split": "train"}
+{"text": "subtract 85 from 997", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "tell me how many teaspoons are in two cups", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "can you text kayla and tell them im running late", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how do they say hello in brazil", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "what's the amount of money accumulated in my bank accounts", "intent": "general", "source_intent": "balance", "source": "CLINC150", "split": "train"}
+{"text": "i need to to the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what amount of miles are in a hundred kilometers", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how do they say yes in brazil", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how many kilos are in 10 pounds", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "that's a possibility", "intent": "general", "source_intent": "maybe", "source": "CLINC150", "split": "train"}
+{"text": "change the response language to french please", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "how do you say thank you in spanish", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "i have to send a text", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "is there a list of recommended shots to get before travelling to kenya", "intent": "general", "source_intent": "vaccines", "source": "CLINC150", "split": "train"}
+{"text": "what is the interest rate on my chase slate credit card", "intent": "general", "source_intent": "interest_rate", "source": "CLINC150", "split": "train"}
+{"text": "tell me what edict means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "let the folks know my gps coordinates", "intent": "general", "source_intent": "share_location", "source": "CLINC150", "split": "train"}
+{"text": "what is regard mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "does the bleu olive have decent reviews", "intent": "general", "source_intent": "restaurant_reviews", "source": "CLINC150", "split": "train"}
+{"text": "send a text to lisa and ask her to call me when she gets home", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "can you text elizabeth and tell them i forgot to bring drinks", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "how can i change centimeters into inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "the name you have for me is what", "intent": "general", "source_intent": "user_name", "source": "CLINC150", "split": "train"}
+{"text": "suggest something for me to make myself for dinner", "intent": "general", "source_intent": "meal_suggestion", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert inches to centimeters", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i need to rollover my 401k to a new job", "intent": "general", "source_intent": "rollover_401k", "source": "CLINC150", "split": "train"}
+{"text": "would it be safe to go to columbia", "intent": "general", "source_intent": "travel_alert", "source": "CLINC150", "split": "train"}
+{"text": "what is the traffic like on the way to town", "intent": "general", "source_intent": "traffic", "source": "CLINC150", "split": "train"}
+{"text": "i wanna change to the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "send mom a text i'll talk to you later", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what interest rate will regions give me", "intent": "general", "source_intent": "interest_rate", "source": "CLINC150", "split": "train"}
+{"text": "how many ss are in narcissism", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "can you text christopher and tell them im on my way", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "goodbye to you", "intent": "general", "source_intent": "goodbye", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 66", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "how do i get to the train on foot", "intent": "general", "source_intent": "directions", "source": "CLINC150", "split": "train"}
+{"text": "what about the calories for this chicken salad", "intent": "general", "source_intent": "calories", "source": "CLINC150", "split": "train"}
+{"text": "find the meaning of qat", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i want your responses to be in french", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "try using a different accent", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "create a new text", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what is the square root of 104", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me why my bank account is frozen", "intent": "general", "source_intent": "account_blocked", "source": "CLINC150", "split": "train"}
+{"text": "what is an 18 percent tip on 20 dollars", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "12 feet is equal to how many inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "do you know french", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "send sal a text and tell them thanks", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what does deceive mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "set your language setting to english", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "thank you for helping me", "intent": "general", "source_intent": "thank_you", "source": "CLINC150", "split": "train"}
+{"text": "what does altruism mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "there is no need to confirm my reservation", "intent": "general", "source_intent": "cancel_reservation", "source": "CLINC150", "split": "train"}
+{"text": "can you talk to me in italian", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "go ahead and connect to my phone", "intent": "general", "source_intent": "sync_device", "source": "CLINC150", "split": "train"}
+{"text": "switch your language setting to english", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "what's the right way to spell miscellaneous", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "let's go ahead and switch your language", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "call the bank and tell them i will be in france on the 16th until the 26th", "intent": "general", "source_intent": "travel_notification", "source": "CLINC150", "split": "train"}
+{"text": "define discretionary", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "i need to know the conversion between tablespoons and teaspoons", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how would i say thank you if i were russian", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "i am in need of a switch to my insurance plan", "intent": "general", "source_intent": "insurance_change", "source": "CLINC150", "split": "train"}
+{"text": "how do you spell hotdog", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "i would like to pay my cell phone bill", "intent": "general", "source_intent": "pay_bill", "source": "CLINC150", "split": "train"}
+{"text": "what is the smallest amount i can pay on my tmobile bill", "intent": "general", "source_intent": "min_payment", "source": "CLINC150", "split": "train"}
+{"text": "i don't know how to spell spaghetti", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "whats the name of the playing song", "intent": "general", "source_intent": "what_song", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me what 30% off 235 is", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "help me set up a direct deposit", "intent": "general", "source_intent": "direct_deposit", "source": "CLINC150", "split": "train"}
+{"text": "whats the definition of transmute", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "yeah that's right, so true", "intent": "general", "source_intent": "yes", "source": "CLINC150", "split": "train"}
+{"text": "how do you convert pounds to grams", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what is 500 x 25", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "send amy a text for me and tell her i need to meet", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "order more checks for my first bank checking account", "intent": "general", "source_intent": "order_checks", "source": "CLINC150", "split": "train"}
+{"text": "book a flight from sacremento to tampa two weeks from now and returning a month after", "intent": "general", "source_intent": "book_flight", "source": "CLINC150", "split": "train"}
+{"text": "how many centimeters are in an inch", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how are yards converted to inches", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "use a male voice now", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "italy is in what timezone", "intent": "general", "source_intent": "timezone", "source": "CLINC150", "split": "train"}
+{"text": "can i see my credit score", "intent": "general", "source_intent": "credit_score", "source": "CLINC150", "split": "train"}
+{"text": "i would prefer to hear you speak like a british male", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "can you tell me where flight dl123 is", "intent": "general", "source_intent": "flight_status", "source": "CLINC150", "split": "train"}
+{"text": "tell me what ten pounds in kilos is", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "flange means what", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how long will the chicken take to cook", "intent": "general", "source_intent": "cook_time", "source": "CLINC150", "split": "train"}
+{"text": "can you swap the language to afrikaans for me", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "please talk to me in spanish", "intent": "writing", "source_intent": "change_language", "source": "CLINC150", "split": "train"}
+{"text": "please set an alarm for 2 pm for me", "intent": "general", "source_intent": "alarm", "source": "CLINC150", "split": "train"}
+{"text": "read me a definition for qat", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "how man z's are in zombie", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "what's 32 degrees fahrenheit in celsisus", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "message mom where are you", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "what's the right spelling of rambunctious", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "i need to know how many cups are in a two gallons", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "i would i say subway if i were english", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how many cups make a gallon", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "how long should i cook chicken", "intent": "general", "source_intent": "cook_time", "source": "CLINC150", "split": "train"}
+{"text": "open yesterday's last payment", "intent": "general", "source_intent": "transactions", "source": "CLINC150", "split": "train"}
+{"text": "tell me what the word arboreal means", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "send ally a text message the message is that i just landed", "intent": "writing", "source_intent": "text", "source": "CLINC150", "split": "train"}
+{"text": "560 divided by 3", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is 15 ounces in grams, please", "intent": "learning", "source_intent": "measurement_conversion", "source": "CLINC150", "split": "train"}
+{"text": "what type of gas do i need to put in this car", "intent": "general", "source_intent": "gas_type", "source": "CLINC150", "split": "train"}
+{"text": "go to the female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "what would tomorrow's date be", "intent": "general", "source_intent": "date", "source": "CLINC150", "split": "train"}
+{"text": "switch to female voice", "intent": "writing", "source_intent": "change_accent", "source": "CLINC150", "split": "train"}
+{"text": "i'd like to know how acommodate is spelled", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}
+{"text": "find out what the word abrogate means for me", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what does 2 + 2 equal", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is 562 times 400", "intent": "learning", "source_intent": "calculator", "source": "CLINC150", "split": "train"}
+{"text": "what is it is all relative mean", "intent": "learning", "source_intent": "definition", "source": "CLINC150", "split": "train"}
+{"text": "what's local slang for goodbye in hawaii", "intent": "writing", "source_intent": "translate", "source": "CLINC150", "split": "train"}
+{"text": "how do i build my credit score", "intent": "general", "source_intent": "improve_credit_score", "source": "CLINC150", "split": "train"}
+{"text": "tell me how to spell automobile", "intent": "writing", "source_intent": "spelling", "source": "CLINC150", "split": "train"}

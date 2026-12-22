@@ -1,0 +1,92 @@
+{
+  "status": "clean",
+  "total_samples": 19088,
+  "splits": {
+    "train": 15259,
+    "val": 1881,
+    "test": 1948
+  },
+  "leakage_audit": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "has_leakage": false,
+  "class_distribution": {
+    "train": {
+      "writing": 2355,
+      "learning": 361,
+      "general": 6321,
+      "coding": 2372,
+      "analysis": 2874,
+      "summarization": 976
+    },
+    "val": {
+      "general": 764,
+      "writing": 270,
+      "learning": 50,
+      "coding": 307,
+      "summarization": 130,
+      "analysis": 360
+    },
+    "test": {
+      "writing": 275,
+      "general": 800,
+      "learning": 39,
+      "coding": 321,
+      "analysis": 367,
+      "summarization": 146
+    }
+  },
+  "source_provenance": {
+    "CLINC150": 1350,
+    "python_code_instruction": 2359,
+    "coding_questions": 641,
+    "Dolly15k": 14738
+  },
+  "text_length_statistics": {
+    "writing": {
+      "count": 2900,
+      "min_chars": 8,
+      "max_chars": 804,
+      "mean_chars": 63.9,
+      "median_chars": 52
+    },
+    "learning": {
+      "count": 450,
+      "min_chars": 11,
+      "max_chars": 84,
+      "mean_chars": 32.3,
+      "median_chars": 31
+    },
+    "general": {
+      "count": 7885,
+      "min_chars": 9,
+      "max_chars": 1976,
+      "mean_chars": 55.9,
+      "median_chars": 45
+    },
+    "coding": {
+      "count": 3000,
+      "min_chars": 30,
+      "max_chars": 3447,
+      "mean_chars": 325.2,
+      "median_chars": 93
+    },
+    "analysis": {
+      "count": 3601,
+      "min_chars": 12,
+      "max_chars": 1319,
+      "mean_chars": 101.5,
+      "median_chars": 85
+    },
+    "summarization": {
+      "count": 1252,
+      "min_chars": 12,
+      "max_chars": 1394,
+      "mean_chars": 56.5,
+      "median_chars": 50
+    }
+  },
+  "verdict": "Zero duplicate leakage detected across train, validation, and test splits."
+}

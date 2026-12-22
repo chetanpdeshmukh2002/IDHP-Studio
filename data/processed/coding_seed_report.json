@@ -1,0 +1,14 @@
+{
+  "examples_written": 3000,
+  "sources_scanned": {
+    "coding_questions": 5000,
+    "python_code_instruction": 18612
+  },
+  "sources_used": [
+    "data\\raw\\coding_questions\\train.csv",
+    "data\\raw\\python_code_instruction\\train.csv"
+  ],
+  "skipped_large_file": "data/raw/coding_questions/test.csv",
+  "max_examples": 3000,
+  "method": "streaming reservoir sample"
+}

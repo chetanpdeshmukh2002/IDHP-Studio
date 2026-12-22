@@ -1,0 +1,143 @@
+{
+  "analysis": {
+    "precision": 0.8710691823899371,
+    "recall": 0.7547683923705722,
+    "f1-score": 0.8087591240875912,
+    "support": 367.0
+  },
+  "coding": {
+    "precision": 0.9968652037617555,
+    "recall": 0.9906542056074766,
+    "f1-score": 0.99375,
+    "support": 321.0
+  },
+  "general": {
+    "precision": 0.8174386920980926,
+    "recall": 0.75,
+    "f1-score": 0.7822685788787483,
+    "support": 800.0
+  },
+  "learning": {
+    "precision": 0.7346938775510204,
+    "recall": 0.9230769230769231,
+    "f1-score": 0.8181818181818182,
+    "support": 39.0
+  },
+  "summarization": {
+    "precision": 0.5142857142857142,
+    "recall": 0.6164383561643836,
+    "f1-score": 0.5607476635514018,
+    "support": 146.0
+  },
+  "writing": {
+    "precision": 0.6402266288951841,
+    "recall": 0.8218181818181818,
+    "f1-score": 0.7197452229299363,
+    "support": 275.0
+  },
+  "accuracy": 0.7941478439425051,
+  "macro avg": {
+    "precision": 0.7624298831636173,
+    "recall": 0.809459343172923,
+    "f1-score": 0.7805754012715828,
+    "support": 1948.0
+  },
+  "weighted avg": {
+    "precision": 0.8077146675972712,
+    "recall": 0.7941478439425051,
+    "f1-score": 0.7973980481193392,
+    "support": 1948.0
+  },
+  "confusion_matrix": [
+    [
+      277,
+      0,
+      52,
+      0,
+      21,
+      17
+    ],
+    [
+      2,
+      318,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      30,
+      0,
+      600,
+      8,
+      58,
+      104
+    ],
+    [
+      0,
+      0,
+      2,
+      36,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      46,
+      3,
+      90,
+      4
+    ],
+    [
+      6,
+      1,
+      34,
+      2,
+      6,
+      226
+    ]
+  ],
+  "labels": [
+    "analysis",
+    "coding",
+    "general",
+    "learning",
+    "summarization",
+    "writing"
+  ],
+  "counts": {
+    "train": {
+      "writing": 2355,
+      "learning": 361,
+      "general": 6321,
+      "coding": 2372,
+      "analysis": 2874,
+      "summarization": 976
+    },
+    "val": {
+      "general": 764,
+      "writing": 270,
+      "learning": 50,
+      "coding": 307,
+      "summarization": 130,
+      "analysis": 360
+    },
+    "test": {
+      "writing": 275,
+      "general": 800,
+      "learning": 39,
+      "coding": 321,
+      "analysis": 367,
+      "summarization": 146
+    }
+  },
+  "sources": {
+    "CLINC150": 1350,
+    "python_code_instruction": 2359,
+    "coding_questions": 641,
+    "Dolly15k": 14738
+  },
+  "leakage_check": "Verified 100% disjoint text sets across train/val/test splits",
+  "note": "Use this classifier as a high-confidence signal; preserve rules as fallback because source data is heterogeneous."
+}
